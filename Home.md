@@ -1,1 +1,1 @@
-Welcome to the sm-doctor.github.io wiki!
+# Welcome to HHI Project's wiki!
